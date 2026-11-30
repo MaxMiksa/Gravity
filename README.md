@@ -90,7 +90,7 @@ Any questions or suggestions? Please contact Zheyuan (Max) Kong (Carnegie Mellon
 Zheyuan (Max) Kong: kongzheyuan@outlook.com | zheyuank@tepper.cmu.edu
 
 <!-- Project view counter -->
-<img src="https://count.getloli.com/@MaxMiksa-Gravity?theme=3d-num&length=7&darkmode=auto&scale=0.6" alt="Views" />
+<img src="https://count.getloli.com/@MaxMiksa-Gravity?theme=3d-num&length=7&darkmode=auto" width="1" height="1" alt="" />
 
 <!-- Global view counter (aggregates into MaxMiksa profile README) -->
 <img src="https://count.getloli.com/@MaxMiksa?theme=3d-num&length=7&darkmode=auto" width="1" height="1" alt="" />
