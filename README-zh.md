@@ -1,19 +1,22 @@
-<h1 align="center">Gravity</h1>
+<p align="center">
+  <img src="assets/banners/gravity-hero.png" alt="Gravity — 面向效率与控制的本地优先 AI Agent 桌面工作室" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://img.shields.io/badge/version-v0.4.3-blue.svg"><img alt="版本" src="https://img.shields.io/badge/版本-v0.4.3-blue.svg" /></a>
   <a href="https://img.shields.io/badge/Desktop-Electron-47848F.svg"><img alt="Desktop" src="https://img.shields.io/badge/Desktop-Electron-47848F.svg" /></a>
   <a href="LICENSE"><img alt="许可证" src="https://img.shields.io/badge/许可证-MIT-green.svg" /></a>
-  &nbsp;&nbsp;
-  <a href="README.md">English</a>
+  &nbsp;
+  <a href="README.md"><img alt="English" src="https://img.shields.io/badge/English-1f2937" /></a>
 </p>
 
-✅ **本地优先（默认本地存储）| 开源可审计 | Chat / Agent 双模式**  
-✅ **多供应商接入 | 文件解析对话 | 流式输出 | Skills & MCP**  
-✅ **Windows / macOS | OpenAI 兼容接口 | Anthropic Agent 工作流**  
+<p align="center">
+  <strong>Gravity — 面向生产效率的本地优先 AI 桌面应用与 Agent 工作室。</strong>
+  <br />
+  将通用对话、Chat / Agent 双模式、多供应商渠道、文档解析、Skills &amp; MCP 与本地数据安全整合在同一工作流中。
+</p>
 
-Gravity 是一个面向生产效率的 AI 桌面应用，核心目标是把通用对话、自动化 Agent 与本地数据安全放到同一个工作流里。
-你可以从聊天开始，也可以在 Agent 模式中把多步骤任务交给 AI 持续执行。
+---
 
 ## 🎬 可视化演示
 

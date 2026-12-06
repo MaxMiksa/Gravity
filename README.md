@@ -1,19 +1,22 @@
-<h1 align="center">Gravity</h1>
+<p align="center">
+  <img src="assets/banners/gravity-hero.png" alt="Gravity — A local-first AI agent studio focused on speed and control" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://img.shields.io/badge/version-v0.4.3-blue.svg"><img alt="Version" src="https://img.shields.io/badge/version-v0.4.3-blue.svg" /></a>
   <a href="https://img.shields.io/badge/Desktop-Electron-47848F.svg"><img alt="Desktop" src="https://img.shields.io/badge/Desktop-Electron-47848F.svg" /></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-green.svg" /></a>
-  &nbsp;&nbsp;
-  <a href="README-zh.md">中文说明</a>
+  &nbsp;
+  <a href="README-zh.md"><img alt="中文说明" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E8%AF%B4%E6%98%8E-1f2937" /></a>
 </p>
 
-✅ **Local-first (data stays on your machine) | Open source | Dual mode: Chat / Agent**  
-✅ **Multi-provider channels | File parsing in chat | Streaming output | Skills & MCP**  
-✅ **Windows / macOS | OpenAI-compatible endpoints | Anthropic Agent workflow**  
+<p align="center">
+  <strong>Gravity — A local-first AI agent studio focused on speed and control.</strong>
+  <br />
+  Combines general chat, autonomous multi-step agents, multi-provider channels, file parsing, Skills &amp; MCP, and local data control into one workspace.
+</p>
 
-Gravity is an AI desktop app focused on real productivity workflows.
-It combines general chat, autonomous agents, and local data control into one workspace.
+---
 
 ## 🎬 Visual Demo
 
